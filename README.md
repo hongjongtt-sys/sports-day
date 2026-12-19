@@ -22,7 +22,7 @@
 - 폰 연습 화면: 주소 끝에 `#phone`
 
 ## 실시간 연결
-Firebase Realtime Database(mathgame 프로젝트)의 `sportsday/방코드/` 아래만 씁니다.
+Firebase Realtime Database(mathgame 프로젝트, 싱가포르)의 `sportsday/방코드/` 아래만 씁니다.
 다른 앱 데이터는 건드리지 않습니다. 판이 끝난 방은 대기실로 돌아갈 때 경기 기록을 비웁니다.
 
 규칙(Realtime Database → 규칙)에 아래 부분을 넣습니다.
